@@ -7,9 +7,9 @@
     "releaseNotes": "All risks and all news now derive from database security, advisory, lifecycle, official, and monitoring source fields when explicit feed arrays are not provided."
   },
   "database": {
-    "version": 165,
+    "version": 166,
     "url": "https://github.com/lida0407/stackradar-updates/releases/latest/download/catalog.json",
-    "notes": "v165: 115 CISA KEV Act Now risks, 82 lifecycle Plan risks, 142 news items (generated 2026-12-12).",
-    "sha256": "9e23980b24c90caa0fab3f598b6af5649f19f849bf73c4cdc0dce38d0096eec2"
+    "notes": "v166: 115 CISA KEV Act Now risks, 81 lifecycle Plan risks, 141 news items (generated 2026-12-13).",
+    "sha256": "bed426cb1df44341981c81841b89a0d54c291162bc59b4b296feab4b0b414065"
   }
 }
