@@ -93970,8 +93970,8 @@
     }
   ],
   "schema": 1,
-  "databaseVersion": 183,
-  "updatedAt": "2026-12-31",
+  "databaseVersion": 184,
+  "updatedAt": "2027-01-01",
   "risks": [
     {
       "id": "kev-cve-2026-149566-vmware-vcenter-server",
@@ -94013,14 +94013,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-149566",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94064,14 +94064,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-41225",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94115,14 +94115,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-41225",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94166,14 +94166,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-41225",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94217,14 +94217,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2023-45648",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94268,14 +94268,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2023-45648",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94319,14 +94319,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2023-45648",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94370,14 +94370,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-131524",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94421,14 +94421,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-131524",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94472,14 +94472,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94523,14 +94523,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94574,14 +94574,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94625,14 +94625,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94676,14 +94676,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94727,14 +94727,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94778,14 +94778,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94829,14 +94829,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94880,14 +94880,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94931,14 +94931,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -94982,14 +94982,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95033,14 +95033,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95084,14 +95084,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145705",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95135,14 +95135,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-15",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-123903",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-15",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95186,14 +95186,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-140097",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95237,14 +95237,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-140097",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95288,14 +95288,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-147577",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95339,14 +95339,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-147577",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95390,14 +95390,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-0342",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95441,14 +95441,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-0342",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95492,14 +95492,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95543,14 +95543,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95594,14 +95594,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95645,14 +95645,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95696,14 +95696,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95747,14 +95747,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95798,14 +95798,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95849,14 +95849,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95900,14 +95900,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -95951,14 +95951,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96002,14 +96002,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96053,14 +96053,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96104,14 +96104,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-105519",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96155,14 +96155,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145717",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96206,14 +96206,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145717",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96257,14 +96257,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145717",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96308,14 +96308,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-131530",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96359,14 +96359,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-07",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-145693",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-07",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96410,14 +96410,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96461,14 +96461,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96512,14 +96512,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96563,14 +96563,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96614,14 +96614,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96665,14 +96665,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96716,14 +96716,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96767,14 +96767,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96818,14 +96818,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96869,14 +96869,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96920,14 +96920,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -96971,14 +96971,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97022,14 +97022,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97073,14 +97073,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97124,14 +97124,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97175,14 +97175,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97226,14 +97226,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97277,14 +97277,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97328,14 +97328,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97379,14 +97379,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97430,14 +97430,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97481,14 +97481,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97532,14 +97532,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97583,14 +97583,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97634,14 +97634,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97685,14 +97685,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97736,14 +97736,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97787,14 +97787,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-139934",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97838,14 +97838,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-25",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-133469",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-25",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97889,14 +97889,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-123890",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97940,14 +97940,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76466",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -97991,14 +97991,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76466",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98042,14 +98042,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76466",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98093,14 +98093,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76466",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98144,14 +98144,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76466",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98196,14 +98196,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-11-18",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2024-10441",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-11-18",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98247,14 +98247,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-29",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76418",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-29",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98298,14 +98298,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-29",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76418",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-29",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98349,14 +98349,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-23",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-114625",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-23",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98400,14 +98400,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-14",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-0322",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-14",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98451,14 +98451,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-14",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-0322",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-14",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98502,14 +98502,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98553,14 +98553,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98604,14 +98604,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98655,14 +98655,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98706,14 +98706,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98757,14 +98757,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98808,14 +98808,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98859,14 +98859,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98910,14 +98910,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -98961,14 +98961,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99012,14 +99012,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99063,14 +99063,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-96951",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-10-13",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99114,14 +99114,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76504",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99165,14 +99165,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76504",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99216,14 +99216,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76504",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99267,14 +99267,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-25",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-67279",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-25",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99318,14 +99318,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-93952",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99369,14 +99369,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-94127",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99420,14 +99420,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-94127",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99471,14 +99471,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-94127",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99522,14 +99522,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-76460",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99573,14 +99573,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-42016",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99624,14 +99624,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-42018",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99675,14 +99675,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-86060",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99726,65 +99726,14 @@
           "t": "Government security authority",
           "badge": "Government",
           "pub": "2026-09-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         },
         {
           "n": "NVD record CVE-2026-67277",
           "t": "Government vulnerability database",
           "badge": "Government",
           "pub": "2026-09-10",
-          "chk": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "kev-cve-2026-82329-jfrog-artifactory",
-      "bucket": "act",
-      "tier": "ACT NOW",
-      "tone": "red",
-      "product": "JFrog Artifactory",
-      "title": "CVE-2026-82329 (JFrog Artifactory Improper Authentication Vulnerability) is in the CISA KEV catalog",
-      "infrastructure_category": "Applications",
-      "brand": "JFrog",
-      "updated": "2026-09-02",
-      "why": [
-        "CVE-2026-82329 was added to the CISA Known Exploited Vulnerabilities catalog on 2026-09-02.",
-        "CISA lists this vulnerability as exploited in the wild.",
-        "CISA remediation due date for US federal agencies: 2026-09-05."
-      ],
-      "match": "Product Family Match",
-      "matchTone": "amber",
-      "conf": "High",
-      "sources": [
-        "CISA KEV",
-        "NVD"
-      ],
-      "cta": "Review Action",
-      "what": "JFrog Artifactory contains an improper authentication vulnerability that under default configuration can allow an unauthenticated attacker with network access to obtain administrative privileges.",
-      "whyD": "Your database maps this product family (JFrog Artifactory) to this vendor. Exploited vulnerabilities are prioritized above all other signals.",
-      "affected": "Verify version",
-      "affTone": "amber",
-      "affNote": "KEV matching is at product-family level. Compare your exact installed version against the affected versions in the NVD record and vendor advisory.",
-      "steps": [
-        "Confirm the exact installed version",
-        "Open the NVD record for CVE-2026-82329",
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Check whether the product is internet-facing and restrict exposure"
-      ],
-      "srcCards": [
-        {
-          "n": "CISA Known Exploited Vulnerabilities",
-          "t": "Government security authority",
-          "badge": "Government",
-          "pub": "2026-09-02",
-          "chk": "2026-12-31"
-        },
-        {
-          "n": "NVD record CVE-2026-82329",
-          "t": "Government vulnerability database",
-          "badge": "Government",
-          "pub": "2026-09-02",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99797,7 +99746,7 @@
       "title": "GitLab 19.7 reaches end of life on 2027-03-18",
       "infrastructure_category": "Applications",
       "brand": "GitLab Inc.",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 19.7 cycle of GitLab.",
         "Plan the migration before security fixes stop."
@@ -99825,7 +99774,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-03-18",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99838,7 +99787,7 @@
       "title": "GitLab 19.6 reaches end of life on 2027-02-18",
       "infrastructure_category": "Applications",
       "brand": "GitLab Inc.",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 19.6 cycle of GitLab.",
         "Plan the migration before security fixes stop."
@@ -99866,7 +99815,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-02-18",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99879,7 +99828,7 @@
       "title": "Red Hat Ansible Automation Platform 2.6 reaches end of life on 2027-10-01",
       "infrastructure_category": "Applications",
       "brand": "Red Hat",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2.6 cycle of Red Hat Ansible Automation Platform.",
         "Plan the migration before security fixes stop."
@@ -99907,48 +99856,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-01",
-          "chk": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "eol-red-hat-ansible-automation-platform-25-red-hat-ansible-automation-platform",
-      "bucket": "plan",
-      "tier": "PLAN",
-      "tone": "blue",
-      "product": "Red Hat Ansible Automation Platform",
-      "title": "Red Hat Ansible Automation Platform 2.5 reached end of life on 2026-10-02",
-      "infrastructure_category": "Applications",
-      "brand": "Red Hat",
-      "updated": "2026-12-31",
-      "why": [
-        "endoflife.date tracks the 2.5 cycle of Red Hat Ansible Automation Platform.",
-        "This cycle no longer receives security fixes."
-      ],
-      "match": "Product Family Match",
-      "matchTone": "gray",
-      "conf": "High",
-      "sources": [
-        "endoflife.date"
-      ],
-      "cta": "",
-      "what": "The 2.5 release cycle of Red Hat Ansible Automation Platform passed its end-of-life date.",
-      "whyD": "Running end-of-life infrastructure means no security patches and usually no vendor support.",
-      "affected": "Verify version",
-      "affTone": "gray",
-      "affNote": "Only deployments on the 2.5 cycle are affected. Confirm the running version.",
-      "steps": [
-        "Confirm which release cycle is deployed",
-        "Check the vendor lifecycle page for extended-support options",
-        "Schedule the upgrade or migration before the milestone"
-      ],
-      "srcCards": [
-        {
-          "n": "endoflife.date/red-hat-ansible-automation-platform",
-          "t": "Aggregated official lifecycle data",
-          "badge": "High Authority",
-          "pub": "2026-10-02",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -99961,7 +99869,7 @@
       "title": "Commvault 11.45 reaches end of life on 2027-12-15",
       "infrastructure_category": "Backup & Recovery",
       "brand": "Commvault",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 11.45 cycle of Commvault.",
         "Plan the migration before security fixes stop."
@@ -99989,7 +99897,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-12-15",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100002,7 +99910,7 @@
       "title": "Commvault 11.42 reaches end of life on 2028-06-15",
       "infrastructure_category": "Backup & Recovery",
       "brand": "Commvault",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 11.42 cycle of Commvault.",
         "Plan the migration before security fixes stop."
@@ -100030,7 +99938,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-06-15",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100043,7 +99951,7 @@
       "title": "Veeam Backup & Replication 12 reaches end of life on 2027-02-28",
       "infrastructure_category": "Backup & Recovery",
       "brand": "Veeam",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 12 cycle of Veeam Backup & Replication.",
         "Plan the migration before security fixes stop."
@@ -100071,7 +99979,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-02-28",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100084,7 +99992,7 @@
       "title": "VMware Cloud Foundation 9.0 reaches end of life on 2027-11-12",
       "infrastructure_category": "Cloud",
       "brand": "Broadcom VMware",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.0 cycle of VMware Cloud Foundation.",
         "Plan the migration before security fixes stop."
@@ -100112,7 +100020,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-11-12",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100125,7 +100033,7 @@
       "title": "VMware Cloud Foundation 5.2 reaches end of life on 2027-10-11",
       "infrastructure_category": "Cloud",
       "brand": "Broadcom VMware",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 5.2 cycle of VMware Cloud Foundation.",
         "Plan the migration before security fixes stop."
@@ -100153,7 +100061,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100166,7 +100074,7 @@
       "title": "Google Kubernetes Engine 1.37 reaches end of life on 2027-12-22",
       "infrastructure_category": "Cloud",
       "brand": "Google Cloud",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.37 cycle of Google Kubernetes Engine.",
         "Plan the migration before security fixes stop."
@@ -100194,7 +100102,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-12-22",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100207,7 +100115,7 @@
       "title": "Google Kubernetes Engine 1.36 reaches end of life on 2027-08-09",
       "infrastructure_category": "Cloud",
       "brand": "Google Cloud",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.36 cycle of Google Kubernetes Engine.",
         "Plan the migration before security fixes stop."
@@ -100235,7 +100143,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-08-09",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100248,7 +100156,7 @@
       "title": "Azure Kubernetes Service 1.37 reaches end of life on 2027-10-31",
       "infrastructure_category": "Cloud",
       "brand": "Microsoft",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.37 cycle of Azure Kubernetes Service.",
         "Plan the migration before security fixes stop."
@@ -100276,7 +100184,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100289,7 +100197,7 @@
       "title": "Azure Kubernetes Service 1.36 reaches end of life on 2027-06-30",
       "infrastructure_category": "Cloud",
       "brand": "Microsoft",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.36 cycle of Azure Kubernetes Service.",
         "Plan the migration before security fixes stop."
@@ -100317,7 +100225,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100330,7 +100238,7 @@
       "title": "Kubernetes 1.38 reaches end of life on 2028-02-28",
       "infrastructure_category": "Containers",
       "brand": "Cloud Native Computing Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.38 cycle of Kubernetes.",
         "Plan the migration before security fixes stop."
@@ -100358,7 +100266,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-02-28",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100371,7 +100279,7 @@
       "title": "Kubernetes 1.37 reaches end of life on 2027-10-28",
       "infrastructure_category": "Containers",
       "brand": "Cloud Native Computing Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.37 cycle of Kubernetes.",
         "Plan the migration before security fixes stop."
@@ -100399,7 +100307,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-28",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100412,7 +100320,7 @@
       "title": "containerd 2.4 reaches end of life on 2027-05-16",
       "infrastructure_category": "Containers",
       "brand": "CNCF containerd project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2.4 cycle of containerd.",
         "Plan the migration before security fixes stop."
@@ -100440,7 +100348,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-05-16",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100453,7 +100361,7 @@
       "title": "containerd 2.3 reaches end of life on 2028-04-30",
       "infrastructure_category": "Containers",
       "brand": "CNCF containerd project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2.3 cycle of containerd.",
         "Plan the migration before security fixes stop."
@@ -100481,7 +100389,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-04-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100494,7 +100402,7 @@
       "title": "Docker Engine 25.0 reached end of life on 2026-12-04",
       "infrastructure_category": "Containers",
       "brand": "Docker",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 25.0 cycle of Docker Engine.",
         "This cycle no longer receives security fixes."
@@ -100522,7 +100430,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-12-04",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100535,7 +100443,7 @@
       "title": "Podman 6.1 reached end of life on 2026-11-10",
       "infrastructure_category": "Containers",
       "brand": "Podman Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 6.1 cycle of Podman.",
         "This cycle no longer receives security fixes."
@@ -100563,7 +100471,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-11-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100576,7 +100484,7 @@
       "title": "Podman 5.8 reaches end of life on 2027-06-07",
       "infrastructure_category": "Containers",
       "brand": "Podman Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 5.8 cycle of Podman.",
         "Plan the migration before security fixes stop."
@@ -100604,7 +100512,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-07",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100617,7 +100525,7 @@
       "title": "Amazon Neptune 1.4.8.1 reaches end of life on 2027-10-27",
       "infrastructure_category": "Databases",
       "brand": "Amazon Web Services",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.4.8.1 cycle of Amazon Neptune.",
         "Plan the migration before security fixes stop."
@@ -100645,7 +100553,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-27",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100658,7 +100566,7 @@
       "title": "Amazon Neptune 1.4.7.1 reaches end of life on 2027-06-03",
       "infrastructure_category": "Databases",
       "brand": "Amazon Web Services",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.4.7.1 cycle of Amazon Neptune.",
         "Plan the migration before security fixes stop."
@@ -100686,7 +100594,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-03",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100699,7 +100607,7 @@
       "title": "ClickHouse 26.9 reached end of life on 2026-12-19",
       "infrastructure_category": "Databases",
       "brand": "ClickHouse",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 26.9 cycle of ClickHouse.",
         "This cycle no longer receives security fixes."
@@ -100727,7 +100635,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-12-19",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100740,7 +100648,7 @@
       "title": "ClickHouse 26.8 reaches end of life on 2027-08-27",
       "infrastructure_category": "Databases",
       "brand": "ClickHouse",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 26.8 cycle of ClickHouse.",
         "Plan the migration before security fixes stop."
@@ -100768,7 +100676,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-08-27",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100781,7 +100689,7 @@
       "title": "CockroachDB 26.4 reaches end of life on 2028-04-26",
       "infrastructure_category": "Databases",
       "brand": "Cockroach Labs",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 26.4 cycle of CockroachDB.",
         "Plan the migration before security fixes stop."
@@ -100809,7 +100717,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-04-26",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100822,7 +100730,7 @@
       "title": "CockroachDB 26.3 reaches end of life on 2027-02-19",
       "infrastructure_category": "Databases",
       "brand": "Cockroach Labs",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 26.3 cycle of CockroachDB.",
         "Plan the migration before security fixes stop."
@@ -100850,7 +100758,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-02-19",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100863,7 +100771,7 @@
       "title": "Couchbase Server 7.6 reaches end of life on 2027-03-31",
       "infrastructure_category": "Databases",
       "brand": "Couchbase",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.6 cycle of Couchbase Server.",
         "Plan the migration before security fixes stop."
@@ -100891,7 +100799,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-03-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100904,7 +100812,7 @@
       "title": "Elasticsearch 9.4 reached end of life on 2026-12-07",
       "infrastructure_category": "Databases",
       "brand": "Elastic",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.4 cycle of Elasticsearch.",
         "This cycle no longer receives security fixes."
@@ -100932,7 +100840,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-12-07",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100945,7 +100853,7 @@
       "title": "Elasticsearch 8.19 reaches end of life on 2027-07-15",
       "infrastructure_category": "Databases",
       "brand": "Elastic",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 8.19 cycle of Elasticsearch.",
         "Plan the migration before security fixes stop."
@@ -100973,7 +100881,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-15",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -100986,7 +100894,7 @@
       "title": "FoundationDB 7.1 reached end of life on 2026-11-20",
       "infrastructure_category": "Databases",
       "brand": "FoundationDB Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.1 cycle of FoundationDB.",
         "This cycle no longer receives security fixes."
@@ -101014,7 +100922,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-11-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101027,7 +100935,7 @@
       "title": "IBM Db2 11.5 reaches end of life on 2027-04-30",
       "infrastructure_category": "Databases",
       "brand": "IBM",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 11.5 cycle of IBM Db2.",
         "Plan the migration before security fixes stop."
@@ -101055,7 +100963,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-04-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101068,7 +100976,7 @@
       "title": "Microsoft SQL Server 14.0 reaches end of life on 2027-10-12",
       "infrastructure_category": "Databases",
       "brand": "Microsoft",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 14.0 cycle of Microsoft SQL Server.",
         "Plan the migration before security fixes stop."
@@ -101096,7 +101004,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-12",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101109,7 +101017,7 @@
       "title": "MongoDB 7.0 reaches end of life on 2027-08-31",
       "infrastructure_category": "Databases",
       "brand": "MongoDB Inc.",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.0 cycle of MongoDB.",
         "Plan the migration before security fixes stop."
@@ -101137,7 +101045,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-08-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101150,7 +101058,7 @@
       "title": "Neo4j 2026.10 reached end of life on 2026-12-10",
       "infrastructure_category": "Databases",
       "brand": "Neo4j",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2026.10 cycle of Neo4j.",
         "This cycle no longer receives security fixes."
@@ -101178,7 +101086,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-12-10",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101191,7 +101099,7 @@
       "title": "Neo4j 2026.09 reached end of life on 2026-10-20",
       "infrastructure_category": "Databases",
       "brand": "Neo4j",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2026.09 cycle of Neo4j.",
         "This cycle no longer receives security fixes."
@@ -101219,7 +101127,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-10-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101232,7 +101140,7 @@
       "title": "MySQL 26.7 reached end of life on 2026-10-20",
       "infrastructure_category": "Databases",
       "brand": "Oracle",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 26.7 cycle of MySQL.",
         "This cycle no longer receives security fixes."
@@ -101260,7 +101168,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-10-20",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101273,7 +101181,7 @@
       "title": "Oracle Database 21 reaches end of life on 2027-07-31",
       "infrastructure_category": "Databases",
       "brand": "Oracle",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 21 cycle of Oracle Database.",
         "Plan the migration before security fixes stop."
@@ -101301,7 +101209,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101314,7 +101222,7 @@
       "title": "PostgreSQL 15 reaches end of life on 2027-11-11",
       "infrastructure_category": "Databases",
       "brand": "PostgreSQL Global Development Group",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 15 cycle of PostgreSQL.",
         "Plan the migration before security fixes stop."
@@ -101342,7 +101250,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-11-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101355,7 +101263,7 @@
       "title": "PostgreSQL 14 reached end of life on 2026-11-12",
       "infrastructure_category": "Databases",
       "brand": "PostgreSQL Global Development Group",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 14 cycle of PostgreSQL.",
         "This cycle no longer receives security fixes."
@@ -101383,7 +101291,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-11-12",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101396,7 +101304,7 @@
       "title": "Redis 8.8 reaches end of life on 2027-01-29",
       "infrastructure_category": "Databases",
       "brand": "Redis Ltd.",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 8.8 cycle of Redis.",
         "Plan the migration before security fixes stop."
@@ -101424,7 +101332,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-01-29",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101437,7 +101345,7 @@
       "title": "Redis 8.6 reached end of life on 2026-11-25",
       "infrastructure_category": "Databases",
       "brand": "Redis Ltd.",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 8.6 cycle of Redis.",
         "This cycle no longer receives security fixes."
@@ -101465,7 +101373,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-11-25",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101478,7 +101386,7 @@
       "title": "Apache Camel 4.23 reached end of life on 2026-12-02",
       "infrastructure_category": "Middleware",
       "brand": "Apache Software Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.23 cycle of Apache Camel.",
         "This cycle no longer receives security fixes."
@@ -101506,7 +101414,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-12-02",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101519,7 +101427,7 @@
       "title": "Apache Camel 4.22 reaches end of life on 2027-08-11",
       "infrastructure_category": "Middleware",
       "brand": "Apache Software Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.22 cycle of Apache Camel.",
         "Plan the migration before security fixes stop."
@@ -101547,7 +101455,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-08-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101560,7 +101468,7 @@
       "title": "Apache Kafka 4.1 reached end of life on 2026-10-26",
       "infrastructure_category": "Middleware",
       "brand": "Apache Software Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.1 cycle of Apache Kafka.",
         "This cycle no longer receives security fixes."
@@ -101588,7 +101496,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-10-26",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101601,7 +101509,7 @@
       "title": "Apache NiFi 2.12 reached end of life on 2026-11-26",
       "infrastructure_category": "Middleware",
       "brand": "Apache Software Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2.12 cycle of Apache NiFi.",
         "This cycle no longer receives security fixes."
@@ -101629,7 +101537,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-11-26",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101642,7 +101550,7 @@
       "title": "Apache Pulsar 4.0 reached end of life on 2026-10-21",
       "infrastructure_category": "Middleware",
       "brand": "Apache Software Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.0 cycle of Apache Pulsar.",
         "This cycle no longer receives security fixes."
@@ -101670,7 +101578,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-10-21",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101683,7 +101591,7 @@
       "title": "Apache Tomcat 9.0 reaches end of life on 2027-03-31",
       "infrastructure_category": "Middleware",
       "brand": "Apache Software Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.0 cycle of Apache Tomcat.",
         "Plan the migration before security fixes stop."
@@ -101711,7 +101619,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-03-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101724,7 +101632,7 @@
       "title": "Spring Boot 4.2 reaches end of life on 2027-12-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.2 cycle of Spring Boot.",
         "Plan the migration before security fixes stop."
@@ -101752,7 +101660,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-12-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101765,7 +101673,7 @@
       "title": "Spring Boot 4.1 reaches end of life on 2027-07-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.1 cycle of Spring Boot.",
         "Plan the migration before security fixes stop."
@@ -101793,7 +101701,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101806,7 +101714,7 @@
       "title": "Spring Cloud 2026.0 reaches end of life on 2027-12-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2026.0 cycle of Spring Cloud.",
         "Plan the migration before security fixes stop."
@@ -101834,7 +101742,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-12-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101847,7 +101755,7 @@
       "title": "Spring Cloud 2025.1 reaches end of life on 2027-07-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2025.1 cycle of Spring Cloud.",
         "Plan the migration before security fixes stop."
@@ -101875,7 +101783,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101888,7 +101796,7 @@
       "title": "Spring Framework 7.1 reaches end of life on 2027-12-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.1 cycle of Spring Framework.",
         "Plan the migration before security fixes stop."
@@ -101916,7 +101824,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-12-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101929,7 +101837,7 @@
       "title": "Spring Framework 7.0 reaches end of life on 2027-07-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.0 cycle of Spring Framework.",
         "Plan the migration before security fixes stop."
@@ -101957,7 +101865,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -101970,7 +101878,7 @@
       "title": "RabbitMQ 4.4 reaches end of life on 2027-07-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom Tanzu / RabbitMQ Team",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.4 cycle of RabbitMQ.",
         "Plan the migration before security fixes stop."
@@ -101998,7 +101906,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102011,7 +101919,7 @@
       "title": "RabbitMQ 4.3 reaches end of life on 2027-01-31",
       "infrastructure_category": "Middleware",
       "brand": "Broadcom Tanzu / RabbitMQ Team",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 4.3 cycle of RabbitMQ.",
         "Plan the migration before security fixes stop."
@@ -102039,7 +101947,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-01-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102052,7 +101960,7 @@
       "title": "HAProxy 3.5 reaches end of life on 2028-01-01",
       "infrastructure_category": "Middleware",
       "brand": "HAProxy Technologies / HAProxy Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 3.5 cycle of HAProxy.",
         "Plan the migration before security fixes stop."
@@ -102080,7 +101988,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-01-01",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102093,7 +102001,7 @@
       "title": "HAProxy 3.3 reaches end of life on 2027-01-01",
       "infrastructure_category": "Middleware",
       "brand": "HAProxy Technologies / HAProxy Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 3.3 cycle of HAProxy.",
         "Plan the migration before security fixes stop."
@@ -102121,7 +102029,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-01-01",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102134,7 +102042,7 @@
       "title": "HashiCorp Vault 2.1 reached end of life on 2026-10-14",
       "infrastructure_category": "Middleware",
       "brand": "HashiCorp",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2.1 cycle of HashiCorp Vault.",
         "This cycle no longer receives security fixes."
@@ -102162,7 +102070,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-10-14",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102175,7 +102083,7 @@
       "title": "IBM MQ 9.3 reaches end of life on 2027-09-30",
       "infrastructure_category": "Middleware",
       "brand": "IBM",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.3 cycle of IBM MQ.",
         "Plan the migration before security fixes stop."
@@ -102203,7 +102111,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102216,7 +102124,7 @@
       "title": "Istio 1.32 reaches end of life on 2027-06-30",
       "infrastructure_category": "Middleware",
       "brand": "Istio Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.32 cycle of Istio.",
         "Plan the migration before security fixes stop."
@@ -102244,7 +102152,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102257,7 +102165,7 @@
       "title": "Istio 1.31 reaches end of life on 2027-03-31",
       "infrastructure_category": "Middleware",
       "brand": "Istio Project",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 1.31 cycle of Istio.",
         "Plan the migration before security fixes stop."
@@ -102285,7 +102193,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-03-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102298,7 +102206,7 @@
       "title": "Cisco IOS XE 17.12 reaches end of life on 2027-09-30",
       "infrastructure_category": "Networking",
       "brand": "Cisco",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 17.12 cycle of Cisco IOS XE.",
         "Plan the migration before security fixes stop."
@@ -102326,7 +102234,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-09-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102339,7 +102247,7 @@
       "title": "BIG-IP 17.1 reaches end of life on 2027-03-31",
       "infrastructure_category": "Networking",
       "brand": "F5",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 17.1 cycle of BIG-IP.",
         "Plan the migration before security fixes stop."
@@ -102367,7 +102275,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-03-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102380,7 +102288,7 @@
       "title": "Ubuntu Server 26.10 reaches end of life on 2027-07-15",
       "infrastructure_category": "Operating Systems",
       "brand": "Canonical",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 26.10 cycle of Ubuntu Server.",
         "Plan the migration before security fixes stop."
@@ -102408,7 +102316,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-15",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102421,7 +102329,7 @@
       "title": "Ubuntu Server 22.04 reaches end of life on 2027-06-01",
       "infrastructure_category": "Operating Systems",
       "brand": "Canonical",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 22.04 cycle of Ubuntu Server.",
         "Plan the migration before security fixes stop."
@@ -102449,7 +102357,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-01",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102462,7 +102370,7 @@
       "title": "Windows Server 2016 reaches end of life on 2027-01-12",
       "infrastructure_category": "Operating Systems",
       "brand": "Microsoft",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 2016 cycle of Windows Server.",
         "Plan the migration before security fixes stop."
@@ -102490,7 +102398,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-01-12",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102503,7 +102411,7 @@
       "title": "SUSE Linux Enterprise Server 16.0 reaches end of life on 2027-11-30",
       "infrastructure_category": "Operating Systems",
       "brand": "SUSE",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 16.0 cycle of SUSE Linux Enterprise Server.",
         "Plan the migration before security fixes stop."
@@ -102531,7 +102439,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-11-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102544,7 +102452,7 @@
       "title": "PAN-OS 11.2 reaches end of life on 2027-05-02",
       "infrastructure_category": "Security",
       "brand": "Palo Alto Networks",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 11.2 cycle of PAN-OS.",
         "Plan the migration before security fixes stop."
@@ -102572,7 +102480,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-05-02",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102585,7 +102493,7 @@
       "title": "PAN-OS 11.1 reaches end of life on 2027-05-03",
       "infrastructure_category": "Security",
       "brand": "Palo Alto Networks",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 11.1 cycle of PAN-OS.",
         "Plan the migration before security fixes stop."
@@ -102613,7 +102521,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-05-03",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102626,7 +102534,7 @@
       "title": "Ceph 21 reaches end of life on 2028-06-01",
       "infrastructure_category": "Storage",
       "brand": "Ceph Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 21 cycle of Ceph.",
         "Plan the migration before security fixes stop."
@@ -102654,7 +102562,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-06-01",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102667,7 +102575,7 @@
       "title": "Ceph 20 reaches end of life on 2027-06-01",
       "infrastructure_category": "Storage",
       "brand": "Ceph Foundation",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 20 cycle of Ceph.",
         "Plan the migration before security fixes stop."
@@ -102695,7 +102603,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-01",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102708,7 +102616,7 @@
       "title": "NetApp ONTAP 9.16.1 reaches end of life on 2028-02-26",
       "infrastructure_category": "Storage",
       "brand": "NetApp",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.16.1 cycle of NetApp ONTAP.",
         "Plan the migration before security fixes stop."
@@ -102736,7 +102644,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2028-02-26",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102749,7 +102657,7 @@
       "title": "NetApp ONTAP 9.15.1 reaches end of life on 2027-07-31",
       "infrastructure_category": "Storage",
       "brand": "NetApp",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.15.1 cycle of NetApp ONTAP.",
         "Plan the migration before security fixes stop."
@@ -102777,7 +102685,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-07-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102790,7 +102698,7 @@
       "title": "VMware vCenter Server 9.0 reaches end of life on 2027-09-17",
       "infrastructure_category": "Virtualization",
       "brand": "Broadcom VMware",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 9.0 cycle of VMware vCenter Server.",
         "Plan the migration before security fixes stop."
@@ -102818,7 +102726,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-09-17",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102831,7 +102739,7 @@
       "title": "VMware vCenter Server 8.0 reaches end of life on 2027-10-11",
       "infrastructure_category": "Virtualization",
       "brand": "Broadcom VMware",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 8.0 cycle of VMware vCenter Server.",
         "Plan the migration before security fixes stop."
@@ -102859,7 +102767,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-10-11",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102872,7 +102780,7 @@
       "title": "Nutanix AOS 7.3 reaches end of life on 2027-06-30",
       "infrastructure_category": "Virtualization",
       "brand": "Nutanix",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.3 cycle of Nutanix AOS.",
         "Plan the migration before security fixes stop."
@@ -102900,7 +102808,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2027-06-30",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     },
@@ -102910,13 +102818,13 @@
       "tier": "PLAN",
       "tone": "blue",
       "product": "Nutanix AOS",
-      "title": "Nutanix AOS 7.0 reaches end of life on 2026-12-31",
+      "title": "Nutanix AOS 7.0 reached end of life on 2026-12-31",
       "infrastructure_category": "Virtualization",
       "brand": "Nutanix",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "why": [
         "endoflife.date tracks the 7.0 cycle of Nutanix AOS.",
-        "Plan the migration before security fixes stop."
+        "This cycle no longer receives security fixes."
       ],
       "match": "Product Family Match",
       "matchTone": "gray",
@@ -102925,7 +102833,7 @@
         "endoflife.date"
       ],
       "cta": "",
-      "what": "The 7.0 release cycle of Nutanix AOS approaches its end-of-life date.",
+      "what": "The 7.0 release cycle of Nutanix AOS passed its end-of-life date.",
       "whyD": "Running end-of-life infrastructure means no security patches and usually no vendor support.",
       "affected": "Verify version",
       "affTone": "gray",
@@ -102941,7 +102849,7 @@
           "t": "Aggregated official lifecycle data",
           "badge": "High Authority",
           "pub": "2026-12-31",
-          "chk": "2026-12-31"
+          "chk": "2027-01-01"
         }
       ]
     }
@@ -103851,7 +103759,7 @@
       "id": "eol-news-nutanix-aos-70-nutanix-aos",
       "vendor": "Nutanix",
       "tag": "Lifecycle",
-      "title": "Nutanix AOS 7.0 end of life scheduled for 2026-12-31",
+      "title": "Nutanix AOS 7.0 is past end of life (2026-12-31)",
       "source": "endoflife.date lifecycle data",
       "badge": "High Authority",
       "date": "2026-12-31",
@@ -105211,21 +105119,6 @@
         "HashiCorp Vault"
       ],
       "why": "A lifecycle milestone applies to the 2.1 cycle of HashiCorp Vault."
-    },
-    {
-      "id": "eol-news-red-hat-ansible-automation-platform-25-red-hat-ansible-automation-platform",
-      "vendor": "Red Hat",
-      "tag": "Lifecycle",
-      "title": "Red Hat Ansible Automation Platform 2.5 is past end of life (2026-10-02)",
-      "source": "endoflife.date lifecycle data",
-      "badge": "High Authority",
-      "date": "2026-10-02",
-      "infrastructure_category": "Applications",
-      "brand": "Red Hat",
-      "rel": [
-        "Red Hat Ansible Automation Platform"
-      ],
-      "why": "A lifecycle milestone applies to the 2.5 cycle of Red Hat Ansible Automation Platform."
     }
   ]
 }
